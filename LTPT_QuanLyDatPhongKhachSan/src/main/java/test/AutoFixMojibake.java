@@ -1,0 +1,226 @@
+package test;
+
+import java.nio.file.*;
+import java.nio.charset.StandardCharsets;
+import java.util.*;
+import java.io.IOException;
+
+public class AutoFixMojibake {
+    public static void main(String[] args) throws IOException {
+        Map<String, String> dict = new HashMap<>();
+        dict.put("L\u1ed7i", "L\u1ed7i");
+        dict.put("c\u1eadp nh\u1eadt", "c\u1eadp nh\u1eadt");
+        dict.put("ti\u1ec1n c\u1ecdc", "ti\u1ec1n c\u1ecdc");
+        dict.put("phi\u1ebfu", "phi\u1ebfu");
+        dict.put("m\u00e3 h\u00f3a", "m\u00e3 h\u00f3a");
+        dict.put("b\u1ea3ng \u0111\u00e3i\u1ec1u khi\u1ec3n", "b\u1ea3ng \u0111\u00e3i\u1ec1u khi\u1ec3n");
+        dict.put("Nh\u00e2n Vi\u00ean", "Nh\u00e2n Vi\u00ean");
+        dict.put("Phong", "Phong");
+        dict.put("ph\u00f2ng", "ph\u00f2ng");
+        dict.put("\u0111\u01b0\u1ee3c", "\u0111\u01b0\u1ee3c");
+        dict.put("\u0111\u1eb7t m\u1edbi", "\u0111\u1eb7t m\u1edbi");
+        dict.put("B\u00ecnh th\u01b0\u1eddng", "B\u00ecnh th\u01b0\u1eddng");
+        dict.put("Tr\u1ea1ng th\u00e1i", "Tr\u1ea1ng th\u00e1i");
+        dict.put("tr\u1ea1ng th\u00e1i", "tr\u1ea1ng th\u00e1i");
+        dict.put("Kh\u00e1ch S\u1ea1n", "Kh\u00e1ch S\u1ea1n");
+        dict.put("Ch\u00e0o m\u1eebng", "Ch\u00e0o m\u1eebng");
+        dict.put("ng\u00e0y tr\u1ea3 d\u1ef1 ki\u1ebfn", "ng\u00e0y tr\u1ea3 d\u1ef1 ki\u1ebfn");
+        dict.put("m\u00e3 ph\u00f2ng", "m\u00e3 ph\u00f2ng");
+        dict.put("th\u00eam", "th\u00eam");
+        dict.put("x\u00f3a", "x\u00f3a");
+        dict.put("\u0111\u00e3", "\u0111\u00e3");
+        dict.put("\u0111\u1ed5i", "\u0111\u1ed5i");
+        dict.put("t\u1ea1o", "t\u1ea1o");
+        dict.put("h\u00f3a \u0111\u01a1n", "h\u00f3a \u0111\u01a1n");
+        dict.put("H\u00f3a \u0111\u01a1n", "H\u00f3a \u0111\u01a1n");
+        dict.put("kh\u00e1ch h\u00e0ng", "kh\u00e1ch h\u00e0ng");
+        dict.put("Kh\u00e1ch h\u00e0ng", "Kh\u00e1ch h\u00e0ng");
+        dict.put("T\u00ecm ki\u1ebfm", "T\u00ecm ki\u1ebfm");
+        dict.put("t\u00ecm ki\u1ebfm", "t\u00ecm ki\u1ebfm");
+        dict.put("th\u1ea5t b\u1ea1i", "th\u1ea5t b\u1ea1i");
+        dict.put("Th\u00e0nh c\u00f4ng", "Th\u00e0nh c\u00f4ng");
+        dict.put("th\u00e0nh c\u00f4ng", "th\u00e0nh c\u00f4ng");
+        dict.put("K\u1ebft n\u1ed1i", "K\u1ebft n\u1ed1i");
+        dict.put("D\u1eef li\u1ec7u", "D\u1eef li\u1ec7u");
+        dict.put("d\u1eef li\u1ec7u", "d\u1eef li\u1ec7u");
+        dict.put("\u0111\u0103ng nh\u1eadp", "\u0111\u0103ng nh\u1eadp");
+        dict.put("\u0110\u0103ng nh\u1eadp", "\u0110\u0103ng nh\u1eadp");
+        dict.put("h\u1ec7 th\u1ed1ng", "h\u1ec7 th\u1ed1ng");
+        dict.put("H\u1ec7 th\u1ed1ng", "H\u1ec7 th\u1ed1ng");
+        dict.put("\u0111\u1eb7t ph\u00f2ng", "\u0111\u1eb7t ph\u00f2ng");
+        dict.put("g\u1eedi", "g\u1eedi");
+        dict.put("m\u1eadt kh\u1ea9u", "m\u1eadt kh\u1ea9u");
+        dict.put("M\u1eadt kh\u1ea9u", "M\u1eadt kh\u1ea9u");
+        dict.put("kh\u00f4i ph\u1ee5c", "kh\u00f4i ph\u1ee5c");
+        dict.put("\u0111\u1ebfn", "\u0111\u1ebfn");
+        dict.put("t\u1eeb", "t\u1eeb");
+        dict.put("B\u1eaft \u0111\u1ea7u", "B\u1eaft \u0111\u1ea7u");
+        dict.put("s\u1eeda", "s\u1eeda");
+        dict.put("\u0111\u1ed3ng \u00fd", "\u0111\u1ed3ng \u00fd");
+        dict.put("\u0110\u1ed3ng \u00fd", "\u0110\u1ed3ng \u00fd");
+        dict.put("H\u1ee7y", "H\u1ee7y");
+        dict.put("h\u1ee7y", "h\u1ee7y");
+        dict.put("C\u1ea3nh b\u00e1o", "C\u1ea3nh b\u00e1o");
+        dict.put("x\u00e1c nh\u1eadn", "x\u00e1c nh\u1eadn");
+        dict.put("X\u00e1c nh\u1eadn", "X\u00e1c nh\u1eadn");
+        dict.put("Qu\u1ea3n l\u00fd", "Qu\u1ea3n l\u00fd");
+        dict.put("qu\u1ea3n l\u00fd", "qu\u1ea3n l\u00fd");
+        dict.put("L\u1ec5 t\u00e2n", "L\u1ec5 t\u00e2n");
+        dict.put("Kh\u00e1c", "Kh\u00e1c");
+        dict.put("ho\u00e0n t\u1ea5t", "ho\u00e0n t\u1ea5t");
+        dict.put("Ho\u00e0n t\u1ea5t", "Ho\u00e0n t\u1ea5t");
+        dict.put("Giao di\u1ec7n", "Giao di\u1ec7n");
+        dict.put("Ph\u00e2n quy\u1ec1n", "Ph\u00e2n quy\u1ec1n");
+        dict.put("truy c\u1eadp", "truy c\u1eadp");
+        dict.put("d\u1ef1a tr\u00ean", "d\u1ef1a tr\u00ean");
+        dict.put("vai tr\u00f2", "vai tr\u00f2");
+        dict.put("tr\u1edf l\u1ea1i", "tr\u1edf l\u1ea1i");
+        dict.put("H\u00f4m nay l\u00e0", "H\u00f4m nay l\u00e0");
+        dict.put("m\u1ed9t ng\u00e0y tuy\u1ec7t v\u1eddi", "m\u1ed9t ng\u00e0y tuy\u1ec7t v\u1eddi");
+        dict.put("m\u1ed9t ng\u00e0y tuy\u1ec7t v\u1eddi", "m\u1ed9t ng\u00e0y tuy\u1ec7t v\u1eddi");
+        dict.put("\u0111\u1ec3 v\u1eadn h\u00e0nh", "\u0111\u1ec3 v\u1eadn h\u00e0nh");
+        dict.put("kh\u00e1ch s\u1ea1n", "kh\u00e1ch s\u1ea1n");
+        dict.put("T\u00ecnh Tr\u1ea1ng Phong", "T\u00ecnh Tr\u1ea1ng Phong");
+        dict.put("Th\u1eddi Gian Th\u1ef1c", "Th\u1eddi Gian Th\u1ef1c");
+        dict.put("Ho\u1ea1t \u0110\u1ed9ng", "Ho\u1ea1t \u0110\u1ed9ng");
+        dict.put("G\u1ea7n \u0110\u00e2y", "G\u1ea7n \u0110\u00e2y");
+        dict.put("C\u00d4NG SU\u1ea4T", "C\u00d4NG SU\u1ea4T");
+        dict.put("PHI\u1ebeU", "PHI\u1ebeU");
+        dict.put("D\u1ef0 B\u00c1O", "D\u1ef0 B\u00c1O");
+        dict.put("T\u00ecm", "T\u00ecm");
+        dict.put("ch\u1ecdn", "ch\u1ecdn");
+        dict.put("nh\u1eadp", "nh\u1eadp");
+        dict.put("t\u00ean", "t\u00ean");
+        dict.put("s\u01a1 \u0111\u1ed3", "s\u01a1 \u0111\u1ed3");
+        dict.put("S\u01a1 \u0111\u1ed3", "S\u01a1 \u0111\u1ed3");
+        dict.put("L\u1ecbch", "L\u1ecbch");
+        dict.put("l\u00e0m vi\u1ec7c", "l\u00e0m vi\u1ec7c");
+        dict.put("ng\u00e0y", "ng\u00e0y");
+        dict.put("Th\u00e1ng", "Th\u00e1ng");
+        dict.put("N\u0103m", "N\u0103m");
+        dict.put("v\u1eeba", "v\u1eeba");
+        dict.put("tr\u1ea3", "tr\u1ea3");
+        dict.put("th\u1ed1ng k\u00ea", "th\u1ed1ng k\u00ea");
+        dict.put("Th\u1ed1ng K\u00ea", "Th\u1ed1ng K\u00ea");
+        dict.put("h\u01b0\u1edbng d\u1eabn", "h\u01b0\u1edbng d\u1eabn");
+        dict.put("ph\u00e2n t\u00e1n", "ph\u00e2n t\u00e1n");
+        dict.put("ti\u1ec1n", "ti\u1ec1n");
+
+        // NEW MOJIBAKE WORDS
+        dict.put("T\u1ea5t c\u1ea3", "T\u1ea5t c\u1ea3");
+        dict.put("\u0110\u00e3 thanh to\u00e1n", "\u0110\u00e3 thanh to\u00e1n");
+        dict.put("Ch\u01b0a thanh to\u00e1n", "Ch\u01b0a thanh to\u00e1n");
+        dict.put("T\u00ecm", "T\u00ecm");
+        dict.put("kh\u00e1ch h\u00e0ng", "kh\u00e1ch h\u00e0ng");
+        dict.put("Kh\u00e1ch h\u00e0ng", "Kh\u00e1ch h\u00e0ng");
+        dict.put("D\u1ecbch v\u1ee5", "D\u1ecbch v\u1ee5");
+        dict.put("d\u1ecbch v\u1ee5", "d\u1ecbch v\u1ee5");
+        dict.put("B\u1ea3o tr\u00ec", "B\u1ea3o tr\u00ec");
+        dict.put("Phong tr\u1ed1ng", "Phong tr\u1ed1ng");
+        dict.put("Phong \u0111\u00e3 \u0111\u1eb7t", "Phong \u0111\u00e3 \u0111\u1eb7t");
+        dict.put("Phong \u0111ang thu\u00ea", "Phong \u0111ang thu\u00ea");
+        dict.put("Lo\u1ea1i ph\u00f2ng", "Lo\u1ea1i ph\u00f2ng");
+        dict.put("Gi\u00e1", "Gi\u00e1");
+        dict.put("Tr\u1ea1ng th\u00e1i", "Tr\u1ea1ng th\u00e1i");
+        dict.put("Thanh to\u00e1n", "Thanh to\u00e1n");
+        dict.put("In h\u00f3a \u0111\u01a1n", "In h\u00f3a \u0111\u01a1n");
+        dict.put("Chi ti\u1ebft", "Chi ti\u1ebft");
+        dict.put("L\u01b0u", "L\u01b0u");
+        dict.put("Th\u00eam", "Th\u00eam");
+        dict.put("C\u1eadp nh\u1eadt", "C\u1eadp nh\u1eadt");
+        dict.put("X\u00f3a", "X\u00f3a");
+        dict.put("Khuy\u1ebfn m\u00e3i", "Khuy\u1ebfn m\u00e3i");
+        dict.put("M\u00e3", "M\u00e3");
+        dict.put("S\u1ed1 \u0111i\u1ec7n tho\u1ea1i", "S\u1ed1 \u0111i\u1ec7n tho\u1ea1i");
+        dict.put("S\u1ed1 l\u01b0\u1ee3ng", "S\u1ed1 l\u01b0\u1ee3ng");
+        dict.put("T\u1ed5ng ti\u1ec1n", "T\u1ed5ng ti\u1ec1n");
+        dict.put("Th\u00e0nh ti\u1ec1n", "Th\u00e0nh ti\u1ec1n");
+        dict.put("Ti\u1ec1n th\u1eeba", "Ti\u1ec1n th\u1eeba");
+        dict.put("Ng\u00e0y l\u1eadp", "Ng\u00e0y l\u1eadp");
+        dict.put("Ng\u00e0y nh\u1eadn", "Ng\u00e0y nh\u1eadn");
+        dict.put("Ng\u00e0y tr\u1ea3", "Ng\u00e0y tr\u1ea3");
+        dict.put("\u0110\u1ed3ng", "\u0110\u1ed3ng");
+        dict.put("Bi\u1ec3u \u0111\u1ed3", "Bi\u1ec3u \u0111\u1ed3");
+        dict.put("Doanh thu", "Doanh thu");
+        dict.put("B\u00e1o c\u00e1o", "B\u00e1o c\u00e1o");
+        dict.put("Th\u1ed1ng k\u00ea", "Th\u1ed1ng k\u00ea");
+        dict.put("M\u00e0n h\u00ecnh", "M\u00e0n h\u00ecnh");
+        dict.put("Qu\u1ea3n l\u00fd", "Qu\u1ea3n l\u00fd");
+        dict.put("H\u00e0ng d\u1eabn", "H\u00e0ng d\u1eabn");
+        dict.put("D\u1eef li\u1ec7u", "D\u1eef li\u1ec7u");
+        dict.put("Ch\u01b0a", "Ch\u01b0a");
+        dict.put("\u0110\u00e3", "\u0110\u00e3");
+        dict.put("H\u00fat thu\u1ed1c", "H\u00fat thu\u1ed1c");
+        dict.put("T\u1ea7ng", "T\u1ea7ng");
+        dict.put("T\u00ecm ki\u1ebfm", "T\u00ecm ki\u1ebfm");
+        dict.put("Tri\u1ec3n khai", "Tri\u1ec3n khai");
+        dict.put("kh\u00f4ng", "kh\u00f4ng");
+        dict.put("Th\u1ea5t b\u1ea1i", "Th\u1ea5t b\u1ea1i");
+        dict.put("Th\u00e0nh c\u00f4ng", "Th\u00e0nh c\u00f4ng");
+        dict.put("\u0110\u1ed3ng \u00fd", "\u0110\u1ed3ng \u00fd");
+        dict.put("X\u00e1c nh\u1eadn", "X\u00e1c nh\u1eadn");
+        dict.put("S\u1ed1", "S\u1ed1");
+        dict.put("\u0111i\u1ec7n tho\u1ea1i", "\u0111i\u1ec7n tho\u1ea1i");
+        dict.put("gi\u1edbi t\u00ednh", "gi\u1edbi t\u00ednh");
+        dict.put("Gi\u01b0\u1eddng", "Gi\u01b0\u1eddng");
+        dict.put("\u0111\u00f3ng", "\u0111\u00f3ng");
+        dict.put("m\u1edf", "m\u1edf");
+        dict.put("v\u00e0", "v\u00e0");
+        dict.put("c\u1ee7a", "c\u1ee7a");
+        dict.put("L\u1ed7i", "L\u1ed7i");
+        dict.put("\u1ea5", "\u1ea5");
+        dict.put("\u1ead", "\u1ead");
+        dict.put("\u1ea3", "\u1ea3");
+        dict.put("\u1ea7", "\u1ea7");
+        dict.put("\u1ea9", "\u1ea9");
+        dict.put("\u1eab", "\u1eab");
+        dict.put("\u1ebd", "\u1ebd");
+        dict.put("\u1eb9", "\u1eb9");
+        dict.put("\u1ebb", "\u1ebb");
+        dict.put("\u1ebf", "\u1ebf");
+        dict.put("\u1ec1", "\u1ec1");
+        dict.put("\u1ec3", "\u1ec3");
+        dict.put("\u1ec5", "\u1ec5");
+        dict.put("\u1ec7", "\u1ec7");
+        dict.put("\u00e1", "\u00e1");
+        dict.put("\u00e0", "\u00e0");
+        dict.put("\u00e2", "\u00e2");
+        dict.put("\u00e3", "\u00e3");
+        dict.put("\u00e9", "\u00e9");
+        dict.put("\u00e8", "\u00e8");
+        dict.put("\u00ea", "\u00ea");
+        dict.put("\u00f3", "\u00f3");
+        dict.put("\u00f2", "\u00f2");
+        dict.put("\u00f4", "\u00f4");
+        dict.put("\u00f5", "\u00f5");
+        dict.put("\u00fa", "\u00fa");
+        dict.put("\u00f9", "\u00f9");
+        dict.put("\u00fd", "\u00fd");
+        dict.put("\u00ec", "\u00ec");
+        dict.put("\u00ed", "\u00ed");
+        dict.put("\u0111\u00e3", "\u0111\u00e3");
+        dict.put("\u0110", "\u0110");
+
+        Files.walk(Paths.get("src/main/java"))
+             .filter(p -> p.toString().endsWith(".java"))
+             .forEach(p -> {
+                 try {
+                     String content = new String(Files.readAllBytes(p), StandardCharsets.UTF_8);
+                     boolean changed = false;
+                     for (Map.Entry<String, String> entry : dict.entrySet()) {
+                         if (content.contains(entry.getKey())) {
+                             content = content.replace(entry.getKey(), entry.getValue());
+                             changed = true;
+                         }
+                     }
+                     if (changed) {
+                         Files.write(p, content.getBytes(StandardCharsets.UTF_8));
+                         System.out.println("Fixed: " + p.toString());
+                     }
+                 } catch (Exception e) {
+                     e.printStackTrace();
+                 }
+             });
+        System.out.println("DONE");
+    }
+}

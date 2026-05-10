@@ -1,0 +1,100 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ClientLauncher",
+            "request": "launch",
+            "mainClass": "launcher.ClientLauncher",
+            "projectName": "hotel-management"
+        },
+        {
+            "type": "java",
+            "name": "ServerLauncher",
+            "request": "launch",
+            "mainClass": "launcher.ServerLauncher",
+            "projectName": "hotel-management"
+        },
+        {
+            "type": "java",
+            "name": "ApplicationLauncher",
+            "request": "launch",
+            "mainClass": "GUI.main.ApplicationLauncher",
+            "projectName": "hotel-management"
+        },
+        {
+            "type": "java",
+            "name": "TestDB",
+            "request": "launch",
+            "mainClass": "server_launcher.TestDB",
+            "projectName": "hotel-management"
+        },
+        {
+            "type": "java",
+            "name": "Server",
+            "request": "launch",
+            "mainClass": "server_launcher.Server",
+            "projectName": "hotel-management"
+        },
+        {
+            "type": "java",
+            "name": "🖥️ Chạy RMI Server",
+            "request": "launch",
+            "mainClass": "server_launcher.Server",
+            "projectName": "LTPT_QuanLyDatPhongKhachSan",
+            "javaExec": "C:\\Program Files\\Java\\jdk-22\\bin\\java.exe",
+            "vmArgs": "--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.math=ALL-UNNAMED -Djava.rmi.server.hostname=localhost",
+            "classPaths": [
+                "${workspaceFolder}/target/classes",
+                "${env:USERPROFILE}/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar",
+                "${env:USERPROFILE}/.m2/repository/org/hibernate/orm/hibernate-core/6.2.7.Final/hibernate-core-6.2.7.Final.jar",
+                "${workspaceFolder}/lib/mariadb-java-client-3.1.4.jar",
+                "${workspaceFolder}/lib/flatlaf-3.4.1.jar",
+                "${workspaceFolder}/lib/jackson-databind-2.17.1.jar",
+                "${workspaceFolder}/lib/jackson-core-2.17.1.jar",
+                "${workspaceFolder}/lib/jackson-annotations-2.17.1.jar",
+                "${workspaceFolder}/lib/jbcrypt-0.4.jar",
+                "${workspaceFolder}/lib/jcalendar-1.4.jar",
+                "${workspaceFolder}/lib/slf4j-api-2.0.13.jar",
+                "${workspaceFolder}/lib/slf4j-simple-2.0.13.jar",
+                "${workspaceFolder}/lib/jakarta.mail-2.0.2.jar",
+                "${workspaceFolder}/lib/jakarta.activation-2.0.1.jar",
+                "${workspaceFolder}/lib/commons-9.3.0.jar",
+                "${workspaceFolder}/lib/io-9.3.0.jar",
+                "${workspaceFolder}/lib/kernel-9.3.0.jar",
+                "${workspaceFolder}/lib/layout-9.3.0.jar",
+                "${workspaceFolder}/lib/itext-pdfa-5.5.9.jar"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "💻 Chạy Client (GUI)",
+            "request": "launch",
+            "mainClass": "GUI.main.ApplicationLauncher",
+            "projectName": "LTPT_QuanLyDatPhongKhachSan",
+            "javaExec": "C:\\Program Files\\Java\\jdk-22\\bin\\java.exe",
+            "vmArgs": "--add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.math=ALL-UNNAMED --add-opens=java.desktop/javax.swing=ALL-UNNAMED --add-opens=java.desktop/java.awt=ALL-UNNAMED -Dsun.java2d.uiScale=1 -Djava.rmi.server.hostname=localhost",
+            "classPaths": [
+                "${workspaceFolder}/target/classes",
+                "${env:USERPROFILE}/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar",
+                "${env:USERPROFILE}/.m2/repository/org/hibernate/orm/hibernate-core/6.2.7.Final/hibernate-core-6.2.7.Final.jar",
+                "${workspaceFolder}/lib/mariadb-java-client-3.1.4.jar",
+                "${workspaceFolder}/lib/flatlaf-3.4.1.jar",
+                "${workspaceFolder}/lib/jackson-databind-2.17.1.jar",
+                "${workspaceFolder}/lib/jackson-core-2.17.1.jar",
+                "${workspaceFolder}/lib/jackson-annotations-2.17.1.jar",
+                "${workspaceFolder}/lib/jbcrypt-0.4.jar",
+                "${workspaceFolder}/lib/jcalendar-1.4.jar",
+                "${workspaceFolder}/lib/slf4j-api-2.0.13.jar",
+                "${workspaceFolder}/lib/slf4j-simple-2.0.13.jar",
+                "${workspaceFolder}/lib/jakarta.mail-2.0.2.jar",
+                "${workspaceFolder}/lib/jakarta.activation-2.0.1.jar",
+                "${workspaceFolder}/lib/commons-9.3.0.jar",
+                "${workspaceFolder}/lib/io-9.3.0.jar",
+                "${workspaceFolder}/lib/kernel-9.3.0.jar",
+                "${workspaceFolder}/lib/layout-9.3.0.jar",
+                "${workspaceFolder}/lib/itext-pdfa-5.5.9.jar"
+            ]
+        }
+    ]
+}
